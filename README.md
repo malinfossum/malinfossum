@@ -8,7 +8,7 @@ Full-stack developer in Norway. I like to be part of the whole process, from the
 
 I came to code from social work, bringing years of listening, meeting people where they are, and untangling systems not designed for the people inside them. That perspective shapes how I build: in the open, documented as I go, and leaving the tools I use better than I found them.
 
-Off the clock: a cat, a view over Mjøsa, an appreciation for Mercedes engineering, and a soft spot for the original Black Ops, Halo Reach, and San Andreas. GTA VI, no pressure.
+Off the clock: a cat, a view over Mjøsa, an appreciation for Mercedes engineering, and a soft spot for the original Black Ops, Halo Reach, and San Andreas. GTA VI was worth the wait.
 
 ---
 
