@@ -136,15 +136,17 @@ Git · Vite · Vitest · Biome · NUnit · Claude&nbsp;Code
 </td>
 <td valign="top" width="70%">
 
-<p><img src="assets/oss-merged.svg" width="250" height="48" alt="19 pull requests merged upstream" /></p>
+<p><img src="assets/oss-merged.svg" width="250" height="48" alt="21 pull requests merged upstream" /></p>
 
-<a href="https://github.com/ChrisTitusTech/winutil"><strong>ChrisTitusTech/winutil</strong></a>&ensp;&nbsp;<img src="assets/stars-67.7k.svg" width="52" height="26" align="middle" alt="67.7k stars" />&ensp;&nbsp;<a href="https://github.com/ChrisTitusTech/winutil/pull/4992">#4992</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4993">#4993</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4995">#4995</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5034">#5034</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5062">#5062</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5090">#5090</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5223">#5223</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5241">#5241</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5243">#5243</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5258">#5258</a>
+<a href="https://github.com/ChrisTitusTech/winutil"><strong>ChrisTitusTech/winutil</strong></a>&ensp;&nbsp;<img src="assets/stars-67.8k.svg" width="52" height="26" align="middle" alt="67.8k stars" />&ensp;&nbsp;<a href="https://github.com/ChrisTitusTech/winutil/pull/4992">#4992</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4993">#4993</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4995">#4995</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5034">#5034</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5062">#5062</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5090">#5090</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5223">#5223</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5241">#5241</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5243">#5243</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5258">#5258</a>
 
-<a href="https://github.com/NVIDIA/SkillSpector"><strong>NVIDIA/SkillSpector</strong></a>&ensp;&nbsp;<img src="assets/stars-29.6k.svg" width="52" height="26" align="middle" alt="29.6k stars" />&ensp;&nbsp;<a href="https://github.com/NVIDIA/SkillSpector/pull/492">#492</a>
+<a href="https://github.com/NVIDIA/SkillSpector"><strong>NVIDIA/SkillSpector</strong></a>&ensp;&nbsp;<img src="assets/stars-29.7k.svg" width="51" height="26" align="middle" alt="29.7k stars" />&ensp;&nbsp;<a href="https://github.com/NVIDIA/SkillSpector/pull/492">#492</a>
 
 <a href="https://github.com/microsoft/winget-pkgs"><strong>microsoft/winget-pkgs</strong></a>&ensp;&nbsp;<img src="assets/stars-11.4k.svg" width="49" height="26" align="middle" alt="11.4k stars" />&ensp;&nbsp;<a href="https://github.com/microsoft/winget-pkgs/pull/423445">#423445</a> · <a href="https://github.com/microsoft/winget-pkgs/pull/466230">#466230</a> · <a href="https://github.com/microsoft/winget-pkgs/pull/477389">#477389</a> · <a href="https://github.com/microsoft/winget-pkgs/pull/479419">#479419</a> · <a href="https://github.com/microsoft/winget-pkgs/pull/483916">#483916</a> · <a href="https://github.com/microsoft/winget-pkgs/pull/491068">#491068</a> · <a href="https://github.com/microsoft/winget-pkgs/pull/494953">#494953</a>
 
 <a href="https://github.com/SpecterShell/Dumplings"><strong>SpecterShell/Dumplings</strong></a>&ensp;&nbsp;<img src="assets/stars-64.svg" width="39" height="26" align="middle" alt="64 stars" />&ensp;&nbsp;<a href="https://github.com/SpecterShell/Dumplings/pull/161">#161</a>
+
+<a href="https://github.com/shift-primal/nordpolen-logistikk"><strong>shift-primal/nordpolen-logistikk</strong></a>&ensp;&nbsp;<a href="https://github.com/shift-primal/nordpolen-logistikk/pull/1">#1</a> · <a href="https://github.com/shift-primal/nordpolen-logistikk/pull/12">#12</a>
 
 </td>
 </tr>
