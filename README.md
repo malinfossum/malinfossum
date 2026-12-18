@@ -138,7 +138,7 @@ Git · Vite · Vitest · Biome · NUnit · Claude&nbsp;Code
 
 <p><img src="assets/oss-merged.svg" width="250" height="48" alt="19 pull requests merged upstream" /></p>
 
-<a href="https://github.com/ChrisTitusTech/winutil"><strong>ChrisTitusTech/winutil</strong></a>&ensp;&nbsp;<img src="assets/stars-67.9k.svg" width="52" height="26" align="middle" alt="67.9k stars" />&ensp;&nbsp;<a href="https://github.com/ChrisTitusTech/winutil/pull/4992">#4992</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4993">#4993</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4995">#4995</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5034">#5034</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5062">#5062</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5090">#5090</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5223">#5223</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5241">#5241</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5243">#5243</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5258">#5258</a>
+<a href="https://github.com/ChrisTitusTech/winutil"><strong>ChrisTitusTech/winutil</strong></a>&ensp;&nbsp;<img src="assets/stars-68k.svg" width="45" height="26" align="middle" alt="68k stars" />&ensp;&nbsp;<a href="https://github.com/ChrisTitusTech/winutil/pull/4992">#4992</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4993">#4993</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/4995">#4995</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5034">#5034</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5062">#5062</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5090">#5090</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5223">#5223</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5241">#5241</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5243">#5243</a> · <a href="https://github.com/ChrisTitusTech/winutil/pull/5258">#5258</a>
 
 <a href="https://github.com/NVIDIA/SkillSpector"><strong>NVIDIA/SkillSpector</strong></a>&ensp;&nbsp;<img src="assets/stars-30k.svg" width="44" height="26" align="middle" alt="30k stars" />&ensp;&nbsp;<a href="https://github.com/NVIDIA/SkillSpector/pull/492">#492</a>
 
@@ -150,7 +150,7 @@ Git · Vite · Vitest · Biome · NUnit · Claude&nbsp;Code
 </tr>
 </table>
 
-<p align="center"><code>Selected from 17 original projects</code> <img src="assets/dot-gold.svg" width="10" height="10" alt="·" /> <code>updated 2026-12-17</code></p>
+<p align="center"><code>Selected from 17 original projects</code> <img src="assets/dot-gold.svg" width="10" height="10" alt="·" /> <code>updated 2026-12-18</code></p>
 <!-- DASHBOARD:END -->
 
 ---
